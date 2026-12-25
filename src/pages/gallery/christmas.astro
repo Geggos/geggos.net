@@ -31,42 +31,78 @@ import c25_Pink_SnowQueen from "../../assets/artwork/christmas/2025/Snow Queen.p
 import c25_Skully_Grinch from "../../assets/artwork/christmas/2025/The Grinch.png";
 import c25_Charlie_ToyElf from "../../assets/artwork/christmas/2025/Toy Elf.png";
 
+import c26_Pink_Shopping from "../../assets/artwork/christmas/2026/Shopping.png";
+import c26_Tori_Mama from "../../assets/artwork/christmas/2026/Mama.png";
+import c26_Lehgo_ButterbreadMan from "../../assets/artwork/christmas/2026/Butterbread_Man.png";
+
+import c26_Rhioker_Camping from "../../assets/artwork/christmas/2026/Camping.png";
+import c26_Yehn_Dog from "../../assets/artwork/christmas/2026/Dog.png";
+import c26_Kiri_WIP from "../../assets/artwork/christmas/2026/D.png";
+import c26_LinkAri_Feast from "../../assets/artwork/christmas/2026/Feast.png";
+import c26_Chef_HotChocolate from "../../assets/artwork/christmas/2026/Hot_Chocolate.png";
+import c26_Sheep_Lights from "../../assets/artwork/christmas/2026/Lights.png";
+import c26_Plasma_Sledding from "../../assets/artwork/christmas/2026/Sledding.png";
+import c26_Spencer_Storytime from "../../assets/artwork/christmas/2026/Storytime.png";
+import c26_Carter_GiftSmuggler from "../../assets/artwork/christmas/2026/Gift_Smuggler.png";
+import c26_AlexBuhCEOofBuhDotMoeTheGreatestEver_GiftGiving from "../../assets/artwork/christmas/2026/Gift_Giving.png";
+import c26_Pobiii_Explosion from "../../assets/artwork/christmas/2026/Explosion.png";
+import c26_Charlie_ChristmasCracker from "../../assets/artwork/christmas/2026/Christmas_Cracker.png";
+import c26_Skully_WinterWalk from "../../assets/artwork/christmas/2026/Winter_Walk.png";
+
 const images2024 = [
 	{ src: c24_Pink_Cookies, alt: "" },
 	{ src: c24_Tori_Christmas, alt: "" },
+	{ src: c24_Lehgo_Decorating, alt: "" },
 	{ src: c24_Rhioker_Watching, alt: "" },
 
 	{ src: c24_Max_Delivering, alt: "" },
-	{ src: c24_Lehgo_Decorating, alt: "" },
+	{ src: c24_Nasa_Skating, alt: "" },
 	{ src: c24_Chef_Roasting, alt: "" },
-
+	{ src: c24_Charlie_Giving, alt: "" },
 
 	{ src: c24_Plasma_Snowman, alt: "" },
-    { src: c24_Sheep_Baking, alt: "" },
+	{ src: c24_Sheep_Baking, alt: "" },
 	{ src: c24_Pobiii_Snowball, alt: "" },
-
 	{ src: c24_Mason_Asking, alt: "" },
-	{ src: c24_Charlie_Giving, alt: "" },
-	{ src: c24_Nasa_Skating, alt: "" },
-
 ];
 
 const images2025 = [
 	{ src: c25_Pink_SnowQueen, alt: "" },
 	{ src: c25_Tori_MrsClaus, alt: "" },
+	{ src: c25_Lehgo_Nutcracker, alt: "" },
 	{ src: c25_Rhioker_SantaClaus, alt: "" },
 
 	{ src: c25_Max_LumberjackElf, alt: "" },
-	{ src: c25_Lehgo_Nutcracker, alt: "" },
+	{ src: c25_Skully_Grinch, alt: "" },
 	{ src: c25_Chef_Conductor, alt: "" },
+	{ src: c25_Charlie_ToyElf, alt: "" },
 
 	{ src: c25_Plasma_Frosty, alt: "" },
 	{ src: c25_Sheep_ChristmasSpirit, alt: "" },
 	{ src: c25_Pobiii_Krampus, alt: "" },
-
 	{ src: c25_Mason_SaintNick, alt: "" },
-	{ src: c25_Charlie_ToyElf, alt: "" },
-    { src: c25_Skully_Grinch, alt: "" },
+];
+
+const images2026 = [
+	{ src: c26_Pink_Shopping, alt: "" },
+	{ src: c26_Tori_Mama, alt: "" },
+	{ src: c26_Lehgo_ButterbreadMan, alt: "" },
+	{ src: c26_Rhioker_Camping, alt: "" },
+
+	{ src: c26_Yehn_Dog, alt: "" },
+	{ src: c26_Kiri_WIP, alt: "" },
+	{ src: c26_LinkAri_Feast, alt: "" },
+	{ src: c26_Chef_HotChocolate, alt: "" },
+
+	{ src: c26_Sheep_Lights, alt: "" },
+	{ src: c26_Plasma_Sledding, alt: "" },
+	{ src: c26_Spencer_Storytime, alt: "" },
+	{ src: c26_Carter_GiftSmuggler, alt: "" },
+
+	{ src: c26_AlexBuhCEOofBuhDotMoeTheGreatestEver_GiftGiving, alt: "" },
+	{ src: c26_Pobiii_Explosion, alt: "" },
+	{ src: c26_Charlie_ChristmasCracker, alt: "" },
+	{ src: c26_Skully_WinterWalk, alt: "" },
 ];
 ---
 
@@ -75,32 +111,59 @@ const images2025 = [
 		<a href="/gallery" class="fancy text-lg self-center">← Back</a>
 		<h1>Christmas</h1>
 
-		<section class="mt-4 flex flex-col gap-2">
-			<h2 class="font-cute text-2xl accent-secondary font-semibold">2025 Christmas Cards</h2>
+		<section class="mt-4 flex flex-col items-center gap-2">
+			<h2 class="font-cute text-2xl accent-secondary font-semibold fancy chr26">2026 Christmas Cards</h2>
 			<hr>
 			<ImageGrid
-				images={images2025}
-				maxImageHeight="250"
+				images={images2026}
+				aspectRatio="4 / 3"
+				fourColumn={true}
 				outline={false}
                 objectFit="contain"
                 rounded={false}
 			/>
 		</section>
 
-		<section>
-			<ImageSingle src={christmas2025Group} alt="" rounded={false} />
+		<section class="mt-16 flex flex-col items-center gap-2">
+			<h2 class="font-cute text-2xl accent-secondary font-semibold fancy chr25">2025 Christmas Cards</h2>
+			<hr>
+			<ImageGrid
+				images={images2025}
+				aspectRatio="20 / 13"
+				fourColumn={true}
+				outline={false}
+                objectFit="contain"
+                rounded={false}
+			/>
+			<ImageSingle class="mt-2" src={christmas2025Group} alt="" rounded={false} />
 		</section>
 
-		<section class="mt-16 flex flex-col gap-2">
-			<h2 class="font-cute text-2xl accent-secondary font-semibold">2024 Christmas Cards</h2>
+		<section class="mt-16 flex flex-col items-center gap-2">
+			<h2 class="font-cute text-2xl accent-secondary font-semibold fancy chr24">2024 Christmas Cards</h2>
 			<hr>
 			<ImageGrid
 				images={images2024}
-				maxImageHeight="250"
+				aspectRatio="20 / 13"
+				fourColumn={true}
 				outline={false}
-                objectFit="cover"
+                objectFit="contain"
                 rounded={true}
 			/>
 		</section>
 	</div>
 </Main>
+
+<style>
+	.chr26 {
+		color: rgb(226, 73, 73);
+	}
+	.chr25 {
+		color: rgb(236, 200, 82);
+	}
+	.chr24 {
+		color: #8da9b9;
+	}
+	.fancy:hover {
+        transform: rotate(1deg);
+    }
+</style>

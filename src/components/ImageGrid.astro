@@ -20,6 +20,7 @@ interface Props {
     maxImageHeight?: string | number;
     outline?: boolean;
     rounded?: boolean;
+    fourColumn?: boolean;
 }
 
 const {
@@ -32,6 +33,7 @@ const {
     maxImageHeight,
     outline = true,
     rounded = true,
+    fourColumn = false,
 } = Astro.props;
 
 const normalizeSize = (value: string | number | undefined, fallback: string) => {
@@ -51,7 +53,7 @@ const lightboxId = `grid-lightbox-${Math.random().toString(36).substr(2, 9)}`;
 ---
 
 <div
-    class="image-grid"
+    class:list={["image-grid", { "four-column": fourColumn }]}
     style={`--image-ratio: ${aspectRatio}; --image-object-fit: ${objectFit}; --image-max-width: ${resolvedMaxImageWidth}; --image-max-height: ${resolvedMaxImageHeight}; --image-outline: ${imageOutline}; --image-radius: ${imageRadius};`}
 >
     {
@@ -113,6 +115,10 @@ const lightboxId = `grid-lightbox-${Math.random().toString(36).substr(2, 9)}`;
     @media (min-width: 1024px) {
         .image-grid {
             --grid-columns: 3;
+        }
+
+        .image-grid.four-column {
+            --grid-columns: 4;
         }
     }
 
